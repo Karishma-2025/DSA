@@ -22,7 +22,7 @@ def binarySearch(arr, x):
     return -1
 
 if __name__ == '__main__':
-    arr = [2, 3, 4, 10, 40]
+    arr = [2, 3, 4, 10, 30]
     x = 10
 
     result = binarySearch(arr, x)
